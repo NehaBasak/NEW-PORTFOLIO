@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Neha Basak | Frontend Developer</title>
+
+    <link rel="icon" type="image/x-icon" href="./assets/istockphoto-1219401681-612x612.jpg" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- AOS link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+          <img src="./assets/Portfolio.jpg" alt="" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <i class="bi bi-list"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+
+            <li class="nav-item ms-lg-3">
+              <a
+                href="./assets/Modern Navy and Gold Resume Design.png"
+                class="btn btn-outline-custom"
+                target="_blank"
+              >
+                Download CV <i class="bi bi-download"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-7 hero-content">
+            <p class="hero-subtitle"><span></span> HELLO, I'M</p>
+
+            <h1>NEHA <span>BASAK</span></h1>
+
+            <h2 class="typing-heading">
+              I'm a <span id="typing-text"></span><span class="cursor">|</span>
+            </h2>
+
+            <p class="hero-description">
+              I'm a passionate front-end developer dedicated to crafting clean,
+              responsive, and visually engaging web experiences. This portfolio
+              showcases my skills in HTML, CSS, JavaScript & Bootstrap through a
+              selection of personal and professional projects. I thoroughly
+              enjoy the complete process of front-end development—from planning
+              and design to coding and deployment—and continuously strive to
+              create intuitive and impactful user interfaces that bring ideas to
+              life on the web.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary-custom">
+                Explore My Work <i class="bi bi-arrow-up-right"></i>
+              </a>
+
+              <a href="#contact" class="btn btn-outline-custom"> Let's Talk </a>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/NehaBasak"
+                target="_blank"
+                aria-label="GitHub"
+                ><i class="bi bi-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/neha-basak-887b31230?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank"
+                aria-label="LinkedIn"
+                ><i class="bi bi-linkedin"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/basak8284?fqnt=dnM0aG1hOWoxaGQ1"
+                target="_blank"
+                aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 text-center mt-lg-0">
+            <div class="hero-image-wrapper">
+              <div class="hero-circle"></div>
+
+              <img
+                src="./assets/WhatsApp Image 2026-11-15 at 7.44.56 PM (1).jpeg"
+                alt="Neha Basak"
+                class="hero-image"
+              />
+
+              <div class="floating-card card-one">
+                <i class="bi bi-code-slash"></i>
+                <span>Frontend Developer</span>
+              </div>
+
+              <div class="floating-card card-two">
+                <i class="bi bi-patch-check-fill"></i>
+                <span>Creative Thinker</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section-padding" id="about">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p>GET TO KNOW ME</p>
+          <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="about-image">
+              <img
+                src="./assets/WhatsApp Image 2026-11-22 at 12.05.38 AM.jpeg"
+                alt="About Neha"
+              />
+              <div class="experience-box">
+                <h3>Creative</h3>
+                <p>Developer & Problem Solver</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <h3 class="about-title">
+              Building Digital Experiences With Creativity & Passion.
+            </h3>
+
+            <p class="about-text">
+              Hello! I'm Neha Basak, a passionate Frontend Developer who enjoys
+              designing and developing modern, attractive websites. I love
+              transforming creative ideas into beautiful digital experiences
+              that offer smooth functionality, engaging layouts, and
+              user-friendly interfaces across different devices and screen
+              sizes.
+            </p>
+
+            <p class="about-text">
+              My technical expertise includes HTML, CSS, JavaScript, Bootstrap,
+              and responsive web design. I enjoy creating visually appealing
+              layouts, interactive elements, and clean website structures while
+              focusing on performance, accessibility, and delivering seamless
+              browsing experiences for every user.
+            </p>
+
+            <div class="row about-details">
+              <div class="col-sm-6">
+                <p><strong>Name:</strong> Neha Basak</p>
+                <p><strong>Profession:</strong> Frontend Developer</p>
+              </div>
+
+              <div class="col-sm-6">
+                <p><strong>Location:</strong> Kolkata, India</p>
+                <p><strong>Availability:</strong> Open to Opportunities</p>
+              </div>
+            </div>
+
+            <a
+              href="./assets/Modern Navy and Gold Resume Design.png"
+              target="_blank"
+              class="btn btn-primary-custom mt-3"
+            >
+              View My CV <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section-padding bg-light-custom" id="skills">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p>MY EXPERTISE</p>
+          <h2>Technical <span>Skills</span></h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="skill-card">
+              <div class="skill-info">
+                <span><i class="bi bi-filetype-html"></i> HTML5</span>
+                <span>90%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="90%"></div>
+              </div>
+
+              <div class="skill-info">
+                <span><i class="bi bi-filetype-css"></i> CSS3</span>
+                <span>85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="85%"></div>
+              </div>
+
+              <div class="skill-info">
+                <span><i class="bi bi-filetype-js"></i> JavaScript</span>
+                <span>75%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="75%"></div>
+              </div>
+
+              <div class="skill-info">
+                <span><i class="bi bi-bootstrap"></i> Bootstrap</span>
+                <span>85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="tech-card">
+                  <i class="bi bi-filetype-html"></i>
+                  <h5>HTML5</h5>
+                  <p>Web Structure</p>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="tech-card">
+                  <i class="bi bi-filetype-css"></i>
+                  <h5>CSS3</h5>
+                  <p>Web Styling</p>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="tech-card">
+                  <i class="bi bi-filetype-js"></i>
+                  <h5>JavaScript</h5>
+                  <p>Interactivity</p>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="tech-card">
+                  <i class="bi bi-bootstrap"></i>
+                  <h5>Bootstrap</h5>
+                  <p>Responsive Design</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section-padding" id="education">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p>MY JOURNEY</p>
+          <h2>Education <span>Background</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div data-aos="fade-right">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span>2013</span>
+                <h4>Secondary School Examination</h4>
+                <h6>Brahmo Balika Shikshalaya</h6>
+                <p>Percentage: 65%</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-aos="fade-left">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span>2019</span>
+                <h4>Diploma in Electronics & Telecommunication Engineering</h4>
+                <h6>Elitte Institute of Engineering & Management</h6>
+                <p>CGPA: 7.9</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-aos="fade-right">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span>2022</span>
+                <h4>B.Tech in Electronics & Communication Engineering</h4>
+                <h6>Ideal Institute of Engineering</h6>
+                <p>CGPA: 8.72</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section-padding bg-light-custom" id="services">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p>WHAT I DO</p>
+          <h2>My <span>Services</span></h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div data-aos="flip-up">
+              <div class="service-card">
+                <i class="bi bi-laptop"></i>
+                <h4>Web Design</h4>
+                <p>
+                  Creating modern, attractive and user-friendly website layouts.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div data-aos="flip-down">
+              <div class="service-card">
+                <i class="bi bi-code-square"></i>
+                <h4>Web Development</h4>
+                <p>
+                  Building responsive and functional websites using modern
+                  technologies.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div data-aos="flip-up">
+              <div class="service-card">
+                <i class="bi bi-phone"></i>
+                <h4>Responsive Design</h4>
+                <p>
+                  Developing websites that work smoothly across mobile, tablet
+                  and desktop.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section class="section-padding" id="experience">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p>MY RESPONSIBILITIES</p>
+          <h2>My <span>Experience</span></h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Experience 1 -->
+          <div class="col-lg-6 col-md-6 col-sm-12">
+            <div data-aos="fade-up-right">
+              <div class="experience-part h-100">
+                <h2>CAPL (CITIZENS ALLIANCE)</h2>
+                <p class="p1">March 2023 - February 2025</p>
+                <p class="p2">
+                  My job role was that of a Junior Executive. Citizens of West
+                  Bengal would call and tell us their problems. We had to take
+                  notes of their concerns and forward them to the particular
+                  department for further action.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience 2 -->
+          <div class="col-lg-6 col-md-6 col-sm-12">
+            <div data-aos="fade-up-left">
+              <div class="experience-part h-100">
+                <h2>SKILLSKRILL INFO SOLUTION PVT. LTD.</h2>
+                <p class="p1">March 2026 – Present</p>
+                <p class="p2">
+                  Worked as a Business Development Executive (BDE), providing
+                  technical support to merchants and sales teams, resolving
+                  operational and transaction-related issues, addressing product
+                  queries, and ensuring smooth business operations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section-padding bg-light-custom" id="projects">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p>MY RECENT WORK</p>
+          <h2>Featured <span>Projects</span></h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <img
+                  src="./assets/Screenshot 2025-06-20 123630.png"
+                  alt="Positivus"
+                />
+              </div>
+              <div class="project-content">
+                <span>HTML / CSS</span>
+                <h4>Positivus Website</h4>
+                <p>
+                  Positivus is a modern digital marketing website built using
+                  HTML and CSS, featuring an attractive design, responsive
+                  layout, smooth navigation, and user-friendly interface.
+                </p>
+                <a
+                  href="https://nehabasak.github.io/Positivus/"
+                  target="_blank"
+                  class="project-link"
+                  >View Project <i class="bi bi-arrow-up-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <img
+                  src="./assets/Screenshot 2025-06-20 123337.png"
+                  alt="Nexcent"
+                />
+              </div>
+              <div class="project-content">
+                <span>HTML / CSS</span>
+                <h4>Nexcent Website</h4>
+                <p>
+                  Nexcent is a modern, dynamic website platform developed using
+                  HTML and CSS, featuring an attractive design, responsive
+                  layout, and user-friendly interface.
+                </p>
+                <a
+                  href=" https://nehabasak.github.io/Nexcent/"
+                  target="_blank"
+                  class="project-link"
+                  >View Project <i class="bi bi-arrow-up-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <img
+                  src="./assets/Screenshot 2025-06-20 123535.png"
+                  alt="Restaurant"
+                />
+              </div>
+              <div class="project-content">
+                <span>HTML / CSS / JavaScript</span>
+                <h4>Restaurant Website</h4>
+                <p>
+                  JavaScript 20 words Restaurant is a modern food booking
+                  website developed using HTML, CSS, and JavaScript, offering an
+                  attractive interface for seamless browsing and easy online
+                  reservations.
+                </p>
+                <a
+                  href="https://nehabasak.github.io/Restaurant-/"
+                  target="_blank"
+                  class="project-link"
+                  >View Project <i class="bi bi-arrow-up-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <img
+                  src="./assets/Screenshot 2025-06-20 124520.png"
+                  alt="Finance"
+                />
+              </div>
+              <div class="project-content">
+                <span>HTML / CSS / JavaScript</span>
+                <h4>IPDC Finance</h4>
+                <p>
+                  IPDC is a modern finance website developed using HTML, CSS,
+                  and JavaScript, featuring an elegant design, responsive
+                  layouts, and user-friendly financial services.
+                </p>
+                <a
+                  href="https://nehabasak.github.io/IPDC/"
+                  target="_blank"
+                  class="project-link"
+                  >View Project <i class="bi bi-arrow-up-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <img
+                  src="./assets/Screenshot 2025-07-22 170141.png"
+                  alt="Car"
+                />
+              </div>
+              <div class="project-content">
+                <span>HTML / CSS / JavaScript</span>
+                <h4>Carpoints Website</h4>
+                <p>
+                  CARPOINTS is a modern car selling website developed using
+                  HTML, CSS, and JavaScript, featuring attractive designs,
+                  responsive layouts, and user-friendly vehicle browsing
+                  experiences.
+                </p>
+                <a
+                  href="https://nehabasak.github.io/CARPOINTS/"
+                  target="_blank"
+                  class="project-link"
+                  >View Project <i class="bi bi-arrow-up-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <img
+                  src="./assets/Screenshot 2025-07-22 165157.png"
+                  alt="Events"
+                />
+              </div>
+              <div class="project-content">
+                <span>HTML / CSS / JavaScript / Bootstrap</span>
+                <h4>Redeemed Events</h4>
+                <p>
+                  Redeemed-Events is a dynamic event management website
+                  developed using HTML, CSS, JavaScript, and Bootstrap,
+                  featuring responsive layouts, elegant designs, and seamless
+                  event experiences.
+                </p>
+                <a
+                  href="https://nehabasak.github.io/Redeemed-Events/"
+                  target="_blank"
+                  class="project-link"
+                  >View Project <i class="bi bi-arrow-up-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-arrows">
+          <button id="prevBtn" type="button">&#10094;</button>
+          <button id="nextBtn" type="button">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section-padding" id="contact">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p>LET'S CONNECT</p>
+          <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="row g-5">
+          <!-- Contact Information -->
+          <div class="col-lg-5">
+            <h3 class="contact-title">Let's Work Together!</h3>
+
+            <p class="about-text">
+              Have a project or an opportunity in mind? Feel free to contact me.
+              I'd love to hear from you.
+            </p>
+
+            <!-- Email -->
+            <div class="contact-info">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h6>Email</h6>
+                <p>
+                  <a href="mailto:nehabasak7101996@gmail.com">
+                    nehabasak7101996@gmail.com
+                  </a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-info">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h6>Location</h6>
+                <p>Kolkata, West Bengal, India</p>
+              </div>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="contact-info">
+              <i class="bi bi-whatsapp"></i>
+              <div>
+                <h6>WhatsApp</h6>
+                <p>
+                  <a href="https://wa.me/918017022898" target="_blank">
+                    8017022898
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-lg-7">
+            <form action="https://api.web3forms.com/submit" method="POST">
+              <label for="name"></label>
+              <br />
+              <input
+                type="hidden"
+                name="access_key"
+                value="74479f3d-6a56-4c0b-ae85-34485284727c"
+              />
+
+              <!-- Email Subject -->
+              <input
+                type="hidden"
+                name="subject"
+                value="New Contact Message - Neha Basak Portfolio"
+              />
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    name="name"
+                    id="name"
+                    class="form-control"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6">
+                  <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    class="form-control"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+
+                <div class="col-12">
+                  <input
+                    type="text"
+                    name="user_subject"
+                    id="user_subject"
+                    class="form-control"
+                    placeholder="Subject"
+                    required
+                  />
+                </div>
+
+                <div class="col-12">
+                  <textarea
+                    name="message"
+                    id="message"
+                    class="form-control"
+                    rows="5"
+                    placeholder="Your Message"
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="col-12">
+                  <button
+                    type="submit"
+                    id="submitBtn"
+                    class="btn btn-primary-custom"
+                  >
+                    Send Message
+                    <i class="bi bi-send"></i>
+                  </button>
+                </div>
+              </div>
+
+              <p id="formMessage" class="mt-3"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container text-center">
+        <a href="#home" class="footer-logo"
+          ><span><</span>NEHA<span>/></span></a
+        >
+
+        <p>Designing Experiences. Developing Possibilities.</p>
+
+        <div class="footer-social">
+          <a href="https://github.com/NehaBasak"
+            ><i class="bi bi-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/neha-basak-887b31230?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            ><i class="bi bi-linkedin"></i
+          ></a>
+          <a href="https://www.instagram.com/basak8284?fqnt=dnM0aG1hOWoxaGQ1"
+            ><i class="bi bi-instagram"></i
+          ></a>
+        </div>
+
+        <div class="footer-bottom">
+          © <span id="year"></span> Neha Basak. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <a href="#home" class="back-to-top" id="backToTop">
+      <i class="bi bi-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/index.js"></script>
+
+    <!-- AOS js  -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <!-- Arrow Buttons -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const projectRow = document.querySelector("#projects .row");
+        const cards = projectRow.querySelectorAll(".project-card");
+
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        if (!projectRow || !cards.length || !prevBtn || !nextBtn) return;
+
+        let currentIndex = 0;
+
+        function moveSlide(index) {
+          if (window.innerWidth >= 768) return;
+
+          if (index >= cards.length) {
+            index = 0;
+          }
+
+          if (index < 0) {
+            index = cards.length - 1;
+          }
+
+          currentIndex = index;
+
+          const card = cards[currentIndex];
+
+          projectRow.scrollTo({
+            left: card.offsetLeft - cards[0].offsetLeft,
+            behavior: "smooth",
+          });
+        }
+
+        // Next Button
+        nextBtn.addEventListener("click", function () {
+          moveSlide(currentIndex + 1);
+        });
+
+        // Previous Button
+        prevBtn.addEventListener("click", function () {
+          moveSlide(currentIndex - 1);
+        });
+
+        // Update index after manual scrolling
+        projectRow.addEventListener("scroll", function () {
+          if (window.innerWidth >= 768) return;
+
+          let closestIndex = 0;
+          let minDistance = Infinity;
+
+          cards.forEach(function (card, index) {
+            const distance = Math.abs(
+              card.offsetLeft - cards[0].offsetLeft - projectRow.scrollLeft,
+            );
+
+            if (distance < minDistance) {
+              minDistance = distance;
+              closestIndex = index;
+            }
+          });
+
+          currentIndex = closestIndex;
+        });
+      });
+    </script>
+  </body>
+</html>
