@@ -6,7 +6,11 @@
 
     <title>Neha Basak | Frontend Developer</title>
 
-    <link rel="icon" type="image/x-icon" href="./assets/istockphoto-1219401681-612x612.jpg" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="./assets/istockphoto-1219401681-612x612.jpg"
+    />
 
     <!-- Bootstrap CSS -->
     <link
@@ -31,6 +35,9 @@
 
     <!-- AOS link -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Kursor.js link -->
+    <link rel="stylesheet" href="https://unpkg.com/kursor/dist/kursor.css" />
   </head>
 
   <body>
@@ -881,6 +888,33 @@
 
           currentIndex = closestIndex;
         });
+      });
+    </script>
+
+    <!-- Kursor.js CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/kursor/dist/kursor.css" />
+
+    <!-- Kursor.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/kursor@0.0.14/dist/kursor.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        try {
+          if (typeof kursor === "undefined") {
+            console.error("Kursor library is not loaded!");
+            return;
+          }
+
+          const cursor = new kursor({
+            type: 1,
+            color: "#10243a",
+            removeDefaultCursor: true,
+          });
+
+          console.log("Custom cursor activated!");
+        } catch (error) {
+          console.error("Kursor error:", error);
+        }
       });
     </script>
   </body>
